@@ -1,0 +1,13 @@
+# system
+.bash*
+.profile
+.vim*
+.cache/
+.landscape/
+.motd*
+.sudo_as_admin_successful
+.lesshst
+.gitconfig
+
+# temp
+*~
